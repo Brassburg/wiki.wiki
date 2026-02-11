@@ -1,1 +1,1 @@
-[![alt](https://media.discordapp.net/attachments/1442122590012571701/1468273794664628424/Brassburg_Season_4_splash.png?ex=698d4f47&is=698bfdc7&hm=92a6df0510d6c5d266e01885ba4e8cda0e93e2b74a6502a601716ec648b959bc&=&format=webp&quality=lossless&width=2576&height=602)]
+![alt](https://media.discordapp.net/attachments/1442122590012571701/1468273794664628424/Brassburg_Season_4_splash.png?ex=698d4f47&is=698bfdc7&hm=92a6df0510d6c5d266e01885ba4e8cda0e93e2b74a6502a601716ec648b959bc&=&format=webp&quality=lossless&width=2576&height=602)
