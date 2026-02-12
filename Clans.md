@@ -1,0 +1,1 @@
+You can create clans to have your raid not being damaged from friendly fire.
