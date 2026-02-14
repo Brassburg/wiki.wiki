@@ -1,1 +1,2 @@
-Create: Numismatics is the mod we use for our economy.
+We use the **Create: Numismatics** mod for our economy on the server.
+This mod adds a currency and a shopping system that works really well together with Create's own system.
