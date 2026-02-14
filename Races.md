@@ -38,7 +38,7 @@ ability.
 - Faster movementspeed
 - Natural glide ability
 - 20 additional mana
-- Mana regenstwice asfast
+- Mana regens twice as fast
 - Slight bonus to luck
 ### Downsides
 - 16 health
