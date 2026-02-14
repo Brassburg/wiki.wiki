@@ -1,1 +1,1 @@
-You can create clans to have your raid not being damaged from friendly fire.
+We've created a new clan system on the server. The command is `/clan` a few options should show up to autocomplete the command, giving options to create new clans, as well as a few other features to pair. **Players in the same clan as each other will have friendly fire turned off.**
