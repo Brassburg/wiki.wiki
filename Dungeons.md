@@ -1,1 +1,2 @@
-We make custom dungeons to give players a challenge and a chance to get special loot.
+At a later state of the season we plan on adding custom Dungeons custom dungeons to give players a challenge and a chance to get special loot.
+The plan for the season is to get a variety of Dungeons with different difficulties. 
