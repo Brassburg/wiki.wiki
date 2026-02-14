@@ -3,6 +3,7 @@ After help from some community members the dream came through and we now hav the
 
 Custom settings we have on the server is the the **Gear Pickaxe** have vein mining when sneak breaking ores and the **Gear Axe** have harvester when sneak breaking trees.
 
-![alt](https://cdn.modrinth.com/data/cached_images/2031174c055ba2db8e4915c1ac4090b972b86f9c.png)
+[[ https://cdn.modrinth.com/data/cached_images/2031174c055ba2db8e4915c1ac4090b972b86f9c.png | height = 400px ]]
+
 
 [Create: Tools n Weapons](https://modrinth.com/mod/createtools-n-weapons)
