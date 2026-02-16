@@ -1,2 +1,1 @@
-At a later state of the season we plan on adding custom Dungeons custom dungeons to give players a challenge and a chance to get special loot.
-The plan for the season is to get a variety of Dungeons with different difficulties. 
+At a later stage of the season we plan on adding custom Dungeons using the DungeonZ mod to give players a challenge and a chance to get special loot. The current plan for the first custom dungeon is a ice themed dungeon making the ice spider more accessible to players and making those drops renewable.
