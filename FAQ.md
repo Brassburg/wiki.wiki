@@ -16,3 +16,11 @@ Last season we had these planes exclusively be obtainable through server events.
 We use the Numismatics mod as the primary economy mod. coins from this mod can be earned passively in two ways:
 - Daily and weekly log-in rewards, paid directly into your personal account
 - Completing any advancements/achievements, also paid directly into your personal account. Note: depending on the rarity of the advancement it will pay different amounts.
+
+### Why can't I move spawners with create contraptions?
+
+We have disabled moving spawners due to the new trial spawners losing all data associated with them as soon as you turn them into a contraption. The same bug is also present when moving vanilla minecraft vaults. making them revert to the default loot table, or even not having a loot table attached.
+
+### When does the server restart?
+
+Server restart times are shown in your local time zone in the discord under #staff-help, it is pinned at the top. 
