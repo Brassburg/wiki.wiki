@@ -1,6 +1,6 @@
 ### Why can't I boost elytra with firework rockets?
 
-No we have that being disabled on this server to try and get people to use the infrastructure that Create adds.
+We have that being disabled on this server to try and get people to use the infrastructure that Create adds.
 
 
 ### My infinite lava source isn't working!
