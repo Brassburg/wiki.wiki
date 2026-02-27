@@ -24,3 +24,8 @@ We have disabled moving spawners due to the new trial spawners losing all data a
 ### When does the server restart?
 
 Server restart times are shown in your local time zone in the discord under #staff-help, it is pinned at the top. 
+
+
+### How big is the map?
+
+The world border is set to be 12000x12000 blocks (6000 blocks radius).
