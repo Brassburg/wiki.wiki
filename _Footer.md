@@ -1,1 +1,0 @@
-![alt](https://media.discordapp.net/attachments/1442122590012571701/1472141893847748797/Brassburg_Season_4_wiki.png?ex=69917e7a&is=69902cfa&hm=a3a86b70f915f5ecfcfee5de508d632246f416fdc7b3e077bf296225bcf75277&=&format=webp&quality=lossless&width=1014&height=238)
