@@ -12,3 +12,5 @@ Here are some of the custom settings we use on **Brassburg Season 4**.
 **Enabled  features:**
 - We have a bunch of custom recipes for different items which you'll see in EMI.
 - Spawn protections
+- World border (12Kx12K)
+- Along the Season you will find custom dungeons to get loot that are restricted due to world border.
