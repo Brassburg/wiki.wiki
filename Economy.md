@@ -3,9 +3,9 @@ This mod adds a currency and a shopping system that works really well together w
 
 [[ https://raw.githubusercontent.com/Layers-of-Railways/ImageDump/main/numismatics/bank_terminal.png | height = 100px ]]
 
-### How do you earn money?
+### How do I earn more money? How does the economy work?
 
-We have set so each achievement grants spurs. You will revive different amount depending on how hard the achievement is.
-
-We use a custom daily and weekly login awards. So by logging on each day or once a week you’ll receive money.
+We use the Numismatics mod as the primary economy mod. coins from this mod can be earned passively in two ways:
+- Daily and weekly log-in rewards, paid directly into your personal account
+- Completing any advancements/achievements, also paid directly into your personal account. Note: depending on the rarity of the advancement it will pay different amounts.
 
