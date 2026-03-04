@@ -9,7 +9,7 @@ Prepare yourself for an epic fight! This seasons Dragon will be stronger then ev
 
 
 ### Guidelines for the Event:
-- Staff will not provide TPing to graves incase of dying in the void.
+- Staff will not provide TPing *(use TP spells at your own risk)* to graves incase of dying in the void.
 - Make sure to use the obituary to find your grave.
 
 
