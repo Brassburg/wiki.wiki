@@ -17,7 +17,7 @@ You can access the shopping district at spawn via this portal or you'll find it 
 
 [[ https://github.com/Brassburg/wiki/blob/main/shop.key.png | height = 350px ]]
 
-To open up a shop at the the Shopping District you'll have to buy a key at the Server Shop. This will give you a advancement that you will have to show at your shop in the Advancement Frame: [[ https://cdn.modrinth.com/data/zUBn5hHr/fec07be103e2ffcdb9ba7e31163162f7736cca89.png | height = 30px ]]
+To open up a shop at the the Shopping District you'll have to buy a key (2 bevels & 4 spurs) in the Brass Depositor at the Server Shop. This will give you a advancement that you will have to show at your shop in the Advancement Frame: [[ https://cdn.modrinth.com/data/zUBn5hHr/fec07be103e2ffcdb9ba7e31163162f7736cca89.png | height = 30px ]]
 
 **CHOOSE YOUR SPOT**
 
