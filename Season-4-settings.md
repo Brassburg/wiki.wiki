@@ -6,7 +6,7 @@ Here are some of the custom settings we use on **Brassburg Season 4**.
 - Man of Many Planes (server reward)
 - Spawner being moveable
 - Iron´s Spell & Spellbooks recipe for Portal frame [Read Here](https://github.com/Brassburg/wiki/wiki/Spawn)
-- Dungeon & Taverns Datapack Enchantments is disabled. [List Here]() 
+- Dungeon & Taverns Datapack Enchantments is disabled. [List Down Below]
 - Fantasy Armor, they are used in the loot capsule [Read Here](https://github.com/Brassburg/wiki/wiki/Tokens)
 
 **Enabled  features:**
@@ -24,11 +24,8 @@ Here are some of the custom settings we use on **Brassburg Season 4**.
 - Ghasted
 - Gravity
 - Illagers Bane
-- Multishot
 - Outreach
 - Photosynthesis
-- Piercing
-- Power
 - Traveler
 - Wax Wings
 - Wither Coated
