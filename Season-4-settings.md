@@ -14,3 +14,21 @@ Here are some of the custom settings we use on **Brassburg Season 4**.
 - Spawn protections
 - World border (12Kx12K)
 - Along the Season you will find custom dungeons to get loot that are restricted due to world border.
+
+
+
+
+### Enchantment List Disabled
+- Andidote
+- Conductivity Curse
+- Ghasted
+- Gravity
+- Illagers Bane
+- Multishot
+- Outreach
+- Photosynthesis
+- Piercing
+- Power
+- Traveler
+- Wax Wings
+- Wither Coated
